@@ -3,8 +3,8 @@
 A full-stack Kanban task management application built with the **MERN stack** (MongoDB, Express.js, React.js, Node.js) featuring JWT authentication, Role-Based Access Control (Admin/Member), and server-side query filtering.
 
 ## Live Links
-- **Live Frontend (Vercel):** https://your-vercel-app.vercel.app
-- **Backend API (Render):** https://your-render-api.onrender.com
+- **Live Frontend (Vercel):** [https://your-vercel-app.vercel.app](https://taskflow-mern-ashy.vercel.app/)
+- **Backend API (Render):** [https://your-render-api.onrender.com](https://taskflow-api-r3he.onrender.com)
 
 ---
 
